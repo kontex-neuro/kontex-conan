@@ -49,3 +49,5 @@ versions:
     folder: 0.14.2
   "0.14.3":
     folder: 0.14.3
+  "0.14.4":
+    folder: 0.14.4
